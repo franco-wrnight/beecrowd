@@ -14,7 +14,6 @@ int main(void) {
     int f1, f2 = 0;
     for (int i = 0; i < test_cases; i++) {
         scanf("%d %d", &f1, &f2);
-        // operar
         printf("%d\n", gcd(f1, f2));
     }
     return 0;

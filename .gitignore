@@ -1,4 +1,9 @@
-cat << 'EOF' > .gitignore
+# Compiled programs: ignore every file without an extension
+*
+!*/
+!*.*
+!Makefile
+
 build/
 *.out
 *.exe
@@ -7,4 +12,3 @@ build/
 *.bin
 .vscode/
 cmake-build-*/
-EOF
